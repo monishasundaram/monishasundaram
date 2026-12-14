@@ -21,7 +21,6 @@
   <a href="mailto:monishasundaram17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_A_MEOW-A89A92?style=for-the-badge&logo=gmail&logoColor=1B1820&labelColor=2E2D3B" alt="email" /></a>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
 
 </div>
 
@@ -55,7 +54,6 @@ mascot   : one very serious calico cat
 | 💬 **Ask me about** | React, Next.js, FastAPI, Node and Express, JWT and Argon2id, Supabase and PostgreSQL, Gemini API |
 | 🐈 **Fun fact** | My profile picture is a pixel calico cat, and yes, it judges my commits |
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 <!-- ───────────────────────── TECH STACK ───────────────────────── -->
 <div align="center"><img src="assets/h-stack.svg" width="100%" alt="TECH STACK" /></div>
@@ -162,7 +160,6 @@ mascot   : one very serious calico cat
 - ⛓️ **Infosys Springboard**: Blockchain 101, Blockchain in Depth, Blockchain for Enterprises
 - 🎪 Participated in IEEE PATHFINDER (KPR Institute)
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 <!-- ───────────────────────── STATS ───────────────────────── -->
 <div align="center"><img src="assets/h-stats.svg" width="100%" alt="STATS" /></div>
@@ -216,5 +213,7 @@ Open to **software development** and **cybersecurity** internships. If you have 
 <a href="https://monisha-pf.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-FBF0D0?style=for-the-badge&logo=netlify&logoColor=1B1820&labelColor=2E2D3B" alt="portfolio" /></a>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for visiting - meow" />
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 </div>

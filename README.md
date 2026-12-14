@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/monishasundaram">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=1100&color=F2A444&center=true&vCenter=true&width=780&height=44&lines=solving+DSA+problems+daily;building+AI+%26+security+tools;hunting+bugs;exploring+blockchain+%26+web+apps" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=1100&color=F2A444&center=true&vCenter=true&width=780&height=44&lines=Strengthening+problem+solving+skills;building+AI+%26+security+tools;hunting+bugs;exploring+blockchain+%26+web+apps" alt="typing animation" />
 </a>
 
 <br/><br/>

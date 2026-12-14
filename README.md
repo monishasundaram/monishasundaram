@@ -16,7 +16,7 @@
 
 <p>
   <a href="https://monisha-pf.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-F2A444?style=for-the-badge&logo=netlify&logoColor=1B1820&labelColor=2E2D3B" alt="portfolio" /></a>
-  <a href="https://linkedin.com/in/monishasundaram-8520663b7"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F28B6E?style=for-the-badge&logo=linkedin&logoColor=1B1820&labelColor=2E2D3B" alt="linkedin" /></a>
+  <a href="https://linkedin.com/in/monishasundaram"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F28B6E?style=for-the-badge&logo=linkedin&logoColor=1B1820&labelColor=2E2D3B" alt="linkedin" /></a>
   <a href="https://leetcode.com/u/monishasa"><img src="https://img.shields.io/badge/LEETCODE-monishasa-FBF0D0?style=for-the-badge&logo=leetcode&logoColor=1B1820&labelColor=2E2D3B" alt="leetcode" /></a>
   <a href="mailto:monishasundaram17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_A_MEOW-A89A92?style=for-the-badge&logo=gmail&logoColor=1B1820&labelColor=2E2D3B" alt="email" /></a>
 </p>
@@ -212,7 +212,7 @@ mascot   : one very serious calico cat
 Open to **software development** and **cybersecurity** internships. If you have a project, a bug to hunt or a collab idea, say hi.
 
 <a href="mailto:monishasundaram17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-F2A444?style=for-the-badge&logo=gmail&logoColor=1B1820&labelColor=2E2D3B" alt="email" /></a>
-<a href="https://linkedin.com/in/monishasundaram-8520663b7"><img src="https://img.shields.io/badge/LINKEDIN-F28B6E?style=for-the-badge&logo=linkedin&logoColor=1B1820&labelColor=2E2D3B" alt="linkedin" /></a>
+<a href="https://linkedin.com/in/monishasundaram"><img src="https://img.shields.io/badge/LINKEDIN-F28B6E?style=for-the-badge&logo=linkedin&logoColor=1B1820&labelColor=2E2D3B" alt="linkedin" /></a>
 <a href="https://monisha-pf.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-FBF0D0?style=for-the-badge&logo=netlify&logoColor=1B1820&labelColor=2E2D3B" alt="portfolio" /></a>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for visiting - meow" />

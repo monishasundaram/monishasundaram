@@ -179,6 +179,6 @@ Open to **software development** and **cybersecurity** internships. If you have 
 <a href="https://linkedin.com/in/monisha-sundaram"><img src="https://img.shields.io/badge/LINKEDIN-F28B6E?style=flat-square&logo=linkedin&logoColor=1B1820&labelColor=2E2D3B" alt="linkedin" /></a>
 <a href="https://monisha-pf.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-FBF0D0?style=flat-square&logo=netlify&logoColor=1B1820&labelColor=2E2D3B" alt="portfolio" /></a>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting - meow" />
+<img src="assets/footer.svg" width="600" alt="Thanks for visiting - meow" />
 
 </div>

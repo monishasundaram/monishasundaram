@@ -25,12 +25,9 @@ monisha@pixel-cat:~$ whoami
 
 monisha@pixel-cat:~$ cat profile.txt
 campus    : V.S.B. Engineering College, B.Tech Information Technology (2025 - 2029)
-cgpa      : 8.44 / 10
-base      : Erode, Tamil Nadu, India
 now       : Web Development Intern @ Kanavu Startup Village
 shipped   : CivicVoice (live), VulnSight AI, NEXUS, AI Database Analyst
 looking   : software development / cybersecurity internships
-languages : English, Tamil
 ```
 
 <div align="center"><img src="assets/h-into.svg" width="100%" alt="WHAT I'M INTO" /></div>

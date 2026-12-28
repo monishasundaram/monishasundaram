@@ -82,36 +82,55 @@ looking   : software development / cybersecurity internships
 
 <div align="center"><img src="assets/h-projects.svg" width="100%" alt="PROJECTS" /></div>
 
-<div align="center">
 <table>
 <tr>
-<td align="center" width="50%">
-  <a href="https://github.com/monishasundaram/CivicVoice"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monishasundaram&repo=CivicVoice&hide_border=true&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0&icon_color=F28B6E" alt="CivicVoice" /></a>
-  <br/><sub>Next.js · Express · Supabase · Gemini Vision · JWT · AES-256 · <a href="https://civic-voice-mu.vercel.app">live demo</a></sub>
+<td valign="top" width="50%">
+
+### [CivicVoice](https://github.com/monishasundaram/CivicVoice)
+Citizens submit, track and publicly verify civic complaints. Live and in use.<br/>
+<sub>Next.js · Express · Supabase · Gemini Vision · JWT · AES-256</sub><br/><br/>
+<a href="https://civic-voice-mu.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-open-F2A444?style=flat-square&labelColor=2E2D3B" alt="live demo" /></a>
+<a href="https://github.com/monishasundaram/CivicVoice"><img src="https://img.shields.io/github/stars/monishasundaram/CivicVoice?style=flat-square&labelColor=2E2D3B&color=F28B6E" alt="stars" /></a>
+
 </td>
-<td align="center" width="50%">
-  <a href="https://github.com/monishasundaram/VulnSight-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monishasundaram&repo=VulnSight-AI&hide_border=true&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0&icon_color=F28B6E" alt="VulnSight AI" /></a>
-  <br/><sub>React 19 · TypeScript · FastAPI · SQLAlchemy · Argon2id · Pytest</sub>
+<td valign="top" width="50%">
+
+### [VulnSight AI](https://github.com/monishasundaram/VulnSight-AI)
+Passive, evidence-led security assessment workspace for authorized targets.<br/>
+<sub>React 19 · TypeScript · FastAPI · SQLAlchemy · Argon2id · Pytest</sub><br/><br/>
+<a href="https://github.com/monishasundaram/VulnSight-AI"><img src="https://img.shields.io/github/stars/monishasundaram/VulnSight-AI?style=flat-square&labelColor=2E2D3B&color=F28B6E" alt="stars" /></a>
+
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
-  <a href="https://github.com/monishasundaram/Nexus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monishasundaram&repo=Nexus&hide_border=true&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0&icon_color=F28B6E" alt="NEXUS" /></a>
-  <br/><sub>Python · FastAPI · React 19 · TypeScript · SQLite</sub>
+<td valign="top" width="50%">
+
+### [NEXUS](https://github.com/monishasundaram/Nexus)
+The What-If Engine: model infrastructure as a graph, break a node, see what fails.<br/>
+<sub>Python · FastAPI · React 19 · TypeScript · SQLite</sub><br/><br/>
+<a href="https://github.com/monishasundaram/Nexus"><img src="https://img.shields.io/github/stars/monishasundaram/Nexus?style=flat-square&labelColor=2E2D3B&color=F28B6E" alt="stars" /></a>
+
 </td>
-<td align="center" width="50%">
-  <a href="https://github.com/monishasundaram/AI-DATABASE-ANALYST"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monishasundaram&repo=AI-DATABASE-ANALYST&hide_border=true&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0&icon_color=F28B6E" alt="AI Database Analyst" /></a>
-  <br/><sub>Python · Streamlit · SQLite · Plotly · OpenAI / Gemini</sub>
+<td valign="top" width="50%">
+
+### [AI Database Analyst](https://github.com/monishasundaram/AI-DATABASE-ANALYST)
+Plain-English questions to safe, read-only SQL, with charts and insights.<br/>
+<sub>Python · Streamlit · SQLite · Plotly · OpenAI / Gemini</sub><br/><br/>
+<a href="https://github.com/monishasundaram/AI-DATABASE-ANALYST"><img src="https://img.shields.io/github/stars/monishasundaram/AI-DATABASE-ANALYST?style=flat-square&labelColor=2E2D3B&color=F28B6E" alt="stars" /></a>
+
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2">
-  <a href="https://github.com/monishasundaram/PROJECT-AETHER"><img src="https://github-readme-stats.vercel.app/api/pin/?username=monishasundaram&repo=PROJECT-AETHER&hide_border=true&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0&icon_color=F28B6E" alt="PROJECT-AETHER" /></a>
-  <br/><sub><!-- TODO: add one line about PROJECT-AETHER's tech here --></sub>
+<td valign="top" colspan="2">
+
+### [PROJECT-AETHER](https://github.com/monishasundaram/PROJECT-AETHER)
+Gesture-controlled 3D computing platform: control 3D models with your hands through a webcam.<br/>
+<sub>Three.js · webcam hand tracking</sub><br/><br/>
+<a href="https://github.com/monishasundaram/PROJECT-AETHER"><img src="https://img.shields.io/github/stars/monishasundaram/PROJECT-AETHER?style=flat-square&labelColor=2E2D3B&color=F28B6E" alt="stars" /></a>
+
 </td>
 </tr>
 </table>
-</div>
 
 <details>
 <summary><b>What each project does</b></summary>
@@ -120,6 +139,7 @@ looking   : software development / cybersecurity internships
 - **VulnSight AI**: an evidence-led, passive security assessment workspace for authorized targets. It checks security headers, HTTPS redirects, TLS metadata and cookies, and exports PDF/JSON reports. Protected by Argon2id, CSRF validation, rate limits and SSRF defences.
 - **NEXUS (The What-If Engine)**: model infrastructure as a dependency graph, break a node, and see what fails and why.
 - **AI Database Analyst**: plain-English questions turned into SQL, guarded by an allow-list validator that permits only SELECT/WITH. Auto schema detection, Plotly charts and CSV/Excel/PDF export.
+- **PROJECT-AETHER**: a gesture-controlled 3D computing platform. Webcam hand tracking drives a Three.js scene for interacting with 3D models.
 
 </details>
 
@@ -145,8 +165,8 @@ looking   : software development / cybersecurity internships
 
 <div align="center">
 
-<img width="400" src="https://github-readme-stats.vercel.app/api?username=monishasundaram&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=1B1820&title_color=F2A444&icon_color=F28B6E&text_color=FBF0D0&ring_color=F2A444" alt="GitHub stats" />
-<img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishasundaram&layout=compact&hide_border=true&langs_count=6&bg_color=1B1820&title_color=F2A444&text_color=FBF0D0" alt="top languages" />
+<img width="400" src="./profile/stats.svg" alt="GitHub stats" />
+<img width="300" src="./profile/top-langs.svg" alt="top languages" />
 
 <img width="520" src="https://streak-stats.demolab.com/?user=monishasundaram&hide_border=true&background=1B1820&ring=F2A444&fire=F28B6E&currStreakLabel=F2A444&currStreakNum=FBF0D0&sideLabels=FBF0D0&sideNums=FBF0D0&dates=A89A92&stroke=2E2D3B" alt="streak" />
 
